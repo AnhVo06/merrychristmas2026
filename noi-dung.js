@@ -18,7 +18,7 @@ window.NOI_DUNG = {
   chuLon: "Merry Christmas",
 
   // Người nhận
-  guiToi: "Thân gửi: Tiểu thư Lào Cai - Ghan:33",
+  guiToi: "Thân gửi: Tiểu thư Lào Cai - Gia Hânnn",
 
   // Tiêu đề lời chúc
   tieuDe: "Giáng Sinh Vui Vẻ!",
